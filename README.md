@@ -87,6 +87,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Zenscrape Agentic Access](https://apis.io/agentic-access/zenscrape/zenscrape-agentic-access/)
 
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Status](https://apis.io/schemas/zenscrape/zenscrape-status/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zenscrape Context](https://apis.io/jsonld/zenscrape/zenscrape-context/)
+
 #### Collections (3)
 
 Postman and Open Collection request collections.
@@ -94,6 +106,12 @@ Postman and Open Collection request collections.
 - [Zenscrape API](https://apis.io/collections/zenscrape/open-zenscrape/)
 - [Zenscrape Account API](https://apis.io/collections/zenscrape/open-zenscrape-account-api/)
 - [Zenscrape Account Scrape API](https://apis.io/collections/zenscrape/open-zenscrape-scrape-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zenscrape API Rules](https://apis.io/rules/zenscrape/zenscrape-rules/)
 
 #### Security (2)
 
@@ -127,21 +145,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://zenscrape.com/)
 - [Documentation](https://app.zenscrape.com/documentation)
 - [Blog](https://zenscrape.com/feed/)
+- [Privacy policy](https://zenscrape.com/privacy-policy)
+- [GitHub](https://github.com/apilayer/)
 
 ## API Evangelist rating
 
-**Kin Score 27.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 56.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 27.4** — agent-aware
+**Agent readiness 32.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,7 +172,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -164,8 +184,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zenscrape/](https://apis.io/providers/zenscrape/).
 
